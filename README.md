@@ -2,6 +2,8 @@
 
 Esta es una aplicación de reservas del Hotel Brisas del Este, diseñada para registrar a los huéspedes mediante su nombre, número de habitación, tipo de tarifas, teléfono, y la cantidad de noches que el huesped desea pasar.
 
+> [!IMPORTANT]
+> **NOTA:** Se recomienda descargar el repositorio usando `git clone`
 ## Datos del Autor
 
 * **Nombre:** Andy Williams Rijo Báez
